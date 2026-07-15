@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "A clean, responsive weather forecast and planning assistant powered by Open-Meteo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
